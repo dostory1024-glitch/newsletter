@@ -1,0 +1,9 @@
+# 빌드 부산물 (index.html에 base64로 이미 포함됨)
+*_b64.txt
+template.zip
+hwpx_extracted/
+
+# 에디터/도구
+.claude/
+.DS_Store
+Thumbs.db
